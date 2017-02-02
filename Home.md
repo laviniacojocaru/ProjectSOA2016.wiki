@@ -376,3 +376,245 @@
 <p><a href="http://mashable.com/2014/04/22/website-disability-friendly/"><strong>http://mashable.com/2014/04/22/website-disability-friendly/</strong></a></p>
 <p><a href="https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx"><strong>https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx</strong></a></p>
 Contact GitHub 
+<!DOCTYPE html>
+<html lang="ro-RO">
+   <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width">
+      <title>Technical report</title>
+      <link rel="stylesheet" href="scholarly.css">
+      <link rel="stylesheet" href="node_modules/prismjs/themes/prism-coy.css">
+   </head>
+   <body prefix="schema: http://schema.org/ xsd: http://www.w3.org/2001/XMLSchema# sa: https://ns.science.ai/">
+      <header>
+         <p class="title">Botanical Garden Web Application </p>
+         <p class="subtitle">Technical report</p>
+      </header>
+      <article id="what" typeof="schema:ScholarlyArticle" resource="#">
+         <h1>Botanical Garden Application</h1>
+         <h2>Technical Report</h2>
+         <section>
+            <ol>
+               <li property="schema:author" typeof="sa:ContributorRole">
+                  <a property="schema:author" typeof="schema:Person">
+                  <span property="schema:givenName">Cojocaru</span>
+                  <span property="schema:familyName">Lavinia</span>
+                  </a>
+               </li>
+               <li property="schema:author" typeof="sa:ContributorRole">
+                  <a property="schema:author" typeof="schema:Person">
+                  <span property="schema:givenName">Alexandra</span>
+                  <span property="schema:familyName">Sandu</span>
+                  </a>
+               </li>
+            </ol>
+         </section>
+         <section typeof="sa:Abstract" id="abstract">
+            <h2>Abstract</h2>
+            <p>
+               The BoW application is described as being a Web tool capable to manage information related to a botanical garden. The users - which can use the application both in anonymous mode or using a login via social networks - will be offered different means of consultation and data management for the exhibits. Some of the information provided could be: the popular/scientific name, the origin and the location on the territory, the main characteristics (such as: the addiction climate or soil), the manner of propagation (such as: seeds, seedling), identifying images available both locally or on other servers, period of cultivation, varieties or other related information.
+            </p>
+         </section>
+         <section typeof="sa:Objectives" id="Objectives">
+            <h2>Objectives</h2>
+            <p>
+            <ol>
+               <li>To implement a web-based portal to efficiently present our exhibits;</li>
+               <li>To have the possibility to share user’s data on social networks;</li>
+               <li>To have an attractive and user-friendly user interface;</li>
+               <li>To have an application whose content can be adaptive to all kind of users (users with different deficiencies, different ages users, different nationalities users)</li>
+               <li>An expected number of at least 10.000 users by the end of the year</li>
+               <li>An expected number of at least 3.000 authorized users by the end of the year</li>
+            </ol>
+            </p>
+            <p>
+         </section>
+         <section typeof="sa:General metrics" id="General metrics">
+            <h2>General metrics</h2>
+            <ul>
+               <li>
+                  The user interface has to be intuitive, user-friendly and pleasing to the eye;
+               </li>
+               <li>
+                  The application has to be cross-browser compatible;
+               </li>
+               <li>
+                  The maximum amount of uses for the starters is 1000, and concurrent users 200;
+               </li>
+               <li>
+                  The application must be scalable.
+               </li>
+            </ul>
+         </section>
+         <section typeof="sa:Branding" id="Branding">
+         <h2>Branding</h2>
+         <p>
+            The following image represents our logo:
+         </p>
+          <p>
+            The image best represents the main idea of BoW application.
+         </p>
+          <p>
+            In particular, this application incorporates the ambition to create an image of relaxation and a willingness to learn more about the environment that we are living in. Also the application desire is to direct its visitors into appreciating more the beauty of the nature, to protect it and also help it grow. It is also important to not forget that nature has a great impact on our inner senses.
+         </p>
+         <section typeof="sa:Assumptions" id="Assumptions">
+            <h2>Assumptions</h2>
+            <p>      
+            <ul>
+               <li>The application will be web-based one;</li>
+               <li>The application will be free to use;</li>
+               <li>Any user will be able to access the application through a web-browser, any web-browser and a mobile one;</li>
+               <li>The design of the application will be an intuitive one </li>
+              <li>The administrator will be the one who will manage all the user rights and also the content of the application</li>
+            </ul>
+         </section>
+         <section typeof="sa:General arhitecture of the application" id="generic-arhitecture">
+     
+		 <section typeof="sa:Logic requirements" id="Logic-requirementsts">
+            <h2>Logic requirements</h2>
+            <h3>1. Login module</h3>
+       <p>
+            In what comes next we are going to illustrate a series of diagrames which will create
+an overview of the use cases:
+
+         </p>
+       <p> Nonregistered user </p>
+            <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/UC_NONReg.PNG" width="880" height="655">
+               <figcaption>
+                  Figure 1. Use case of the login module for a nonregistered user
+               </figcaption>
+            </figure>
+       <p> Registered user </p>
+            <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/UC_REg.PNG" width="880" height="655">
+               <figcaption>
+                  Figure 1. Use case of the login module for a registered user
+               </figcaption>
+            </figure>
+       <p> System </p>
+            <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/UC_SYStem.PNG" width="880" height="655">
+               <figcaption>
+                  Figure 1. Use case of the login module from the system point of view
+               </figcaption>
+            </figure>
+            
+       <section typeof="sa:Software-architecture" id="Software-architecture">
+            <h2>Software architecture</h2>
+       <p>Regarding the software design of the application, for web app we adopted the multi-tiered architecture as it is also presented also in the following figure:</p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/architecture.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. The logic of the app
+               </figcaption>
+            </figure>
+         <p> As it can be seen, the User Interface is represented by the interface from the Browser or from the Mobile. The ‘Client request’ is passing through the User Interface and through the ‘REST API’ which is giving access to the user to the Web resources. This request is after that passing through the ‘Rest Proxy’ which is used for the improvement of the user response time.  </p>
+         <p>In what comes next, the system is requesting a few services that APIs can offer in order for our app to cover all the needs of the clients in order to be able to use the Web app and also to achieve the main objectives that they had when using our app. In our application, the user has the possibility to either create a new user – where we will use the ‘Account Service’ – or simply navigate throught the app as an unregistered user. Of course, the permissions will be different for these 2 types of users. The user accounts and all the informations related to our users will be kept on the DataBase. </p>
+         <p> Regarding the ‘Stocks Service’, it’s main objective is to keep the stock for both the flower that we have in Our store and the one that are used as exhibits for our Botanical Garden. As you may expect, when a specific product is sold from our store, the stock is updated and also for specific species of seasonal flowers. Moreover, the payments that will be done for the sold flowers from our store will be managed using the ‘Payment Service’.</p>
+         <p> The ‘Search Service’ is used for the possibility to filter the content on our app,. in our case we are talking about the exhibits in our botanical garden. The Service will create indexes , load data, execute different queries depending on the filters applied and will return the results. Also, the users have the possibility to Import/Export data from our app. This functionality is facilitated through the ‘Import/Export Service’ which is also managed using the DB.</p>
+          <p> Taking into consideration that the user has also the possibilitu to be located in our Botanic Garden and to be guided to the location that he/she wants to get to inside the Garden, we used the ‘Location Services’ provided by Google.</p>
+         <p> The functionalities of our web app are determined by all its components which are presented in the next diagram through its main modules and the relationships between them.</p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/mainmodulesdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. The main modules of the application
+               </figcaption>
+            </figure>
+         <p> In the diagram are presented the main service components: Search, Stock and Account Services and the REST API used to create the connection between them. In our case, Google, Facebook and PayPal for the payment of the Orders. </p>
+         <p> In what comes next we are going to present the flows of the information within the system and we will attach some data flows diagrams: </p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/signinsignupdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. The authentication service
+               </figcaption>
+            </figure>
+         
+         <p>As in the case of many other web applications, the user are of 2 types in the case of this diagram. One type is related to the users that do not have an account and the users that already have one. </p>
+         <p>Firstly, we will start with the users that do not have an already existing account and plan on creating a new one. In order to sign up each and everyone of them will have to fill in the ‘Sign up’ form and Submit it. As a results of this action, the system will send an e-mail confirmation than will need to be accepted by the user in order for the sign up to be complete. </p>
+         <p>And here is where the second type of user is taken into consideration. This time the user has an account created. In this case, the user has the possibility to Login using the form. Once the ‘Login’ form is filled in, the system will check the information provided also in the Users Table where all the information related to the Users are managed. In case the login can not be done because maybe the user forgot the password or the user simply wants to change the password as a security measure, the system provides the possibility to change the password via e-mail and confirmation. Once Logged in, of course, the user has also the possibility to Log out.</p>
+         <p>In the next part of the technical report, we will present the rights that the register/nonregistered users have among the functionalities of our web application. </p>
+         <p>In what will be seen in the below figure, we will describe the main functionalities of our application taking into consideration  the rights of the users. This time we have 2 other types of uers, the logged in and the one that are not logged in which will be refered to as visitors.  </p>
+         <p>The logged in users will have the possibilities to place orders which will be managed in the table with the same name and also pay the order using the order details. All the payment details will be stored in the Payments table. This type of users will also have the possibility to search into the list of exhibits using different filter functions. The search results will provide also more information about the flowers which will be returned as a result of applying the filters. All the details for the exhibits will be stored in the table with the same name. For each of the resulted flowers, the user has the possibility to add different comments which are managed in the Comments table. </p>
+         <p>As a difference, the visitors only have the possibility to preview the comment added by the logged in users. They will not be able to add any opinion. But they will be able to filter the Store list and also the list of exhibits of the  </p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/usersflowdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. The functionalitites for each type of user
+               </figcaption>
+            </figure>
+         <p>Regarding the data flows and the interactions between the objects, our web application is implemented using the Model-View-Controller (MVC) software design pattern, which is represented through the following sequence diagrams: </p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/orderandpaymentdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. Order Process
+               </figcaption>
+           </figure>
+           <p>For a better understanding of the diagram we will present the use case on which it is based. In this case, the user while navigating through Our Store navigator and selecting the item, the system is calculating the Total value that should be paid and is creating a check out in order for the payment to be performed. The payment in our case is performed using a third-party transaction.</p>
+           <p>In what comes next, we are going to present sequence diagram related to the user login.</p>
+          <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/logindiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. Login Process
+               </figcaption>
+           </figure>
+         <p>In this case, the user is using the ‘Log in’ function from the Home Page of our app and the request is sent to the system, after the login details are checked and the search in performed in the DB taking into consideration the indexes and is returning the results that can be both as an error message informing the user that the login data is not the correct one and also as a validation message, letting the user perform the login.</p>
+         <p>Once logged in the user has also the possibility to add any comment at the page for each of the products from our store. This functionality will be presented in the next diagram:</p>
+         <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/commentdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. Comment Functionality
+               </figcaption>
+           </figure>
+         <p>Once the post will be added by the user, the system is the one who validates it and sends the data to the data base in order to be recorded. After validating the comment, it presence will be seen in the Comments list also by the registered users and the visitors of the app.</p>
+         <p>Moreover, we will attach also the diagram related to the functionality of filtering the data. </p>
+          <figure typeof="sa:Image">
+               <img src="https://raw.githubusercontent.com/laviniacojocaru/ProjectSOA2016/master/searchfilterdiagram.png" width="880" height="655">
+               <figcaption>
+                  Figure 1. Filter Functionality
+               </figcaption>
+            <p>Once the user has selected the filters that should be applied, the Controller is taking over the search query and is sending it to the data base through the Filter Manager for each of the filters that our application has. The results are send to the controller and displayed in the View. </p>
+         
+           
+         
+         
+         
+            <h2>References</h2>
+            <dl>
+               <dd id="ref-nyt" typeof="schema:ScholarlyArticle"
+                  resource="http://www.hobo-web.co.uk/design-website-for-blind/">
+                  <cite property="schema:name"><a
+                     href="http://www.hobo-web.co.uk/design-website-for-blind/">THow To Design Websites For Blind/Visually Impaired, Deaf, Disabled & Dyslexic Visitors</a></cite>,
+                  by
+                  <span property="schema:author" typeof="schema:Person">
+                  <span property="schema:name">Shaun Anderson</span>
+                  </span>;
+                  <time property="schema:datePublished" datetime="2014-03" datatype="xsd:gYearMonth">MAY 17TH, 2016
+</time>.
+               </dd>
+               <dd id="ref-sa-ontology" typeof="schema:ScholarlyArticle"
+                  resource="http://mashable.com/2014/04/22/website-disability-friendly/">
+                  <cite property="schema:name"><a
+                     href="http://mashable.com/2014/04/22/website-disability-friendly/">9 Simple Tips for Making Your Website Disability-Friendly</a></cite>,
+                  by
+                  <span property="schema:author" typeof="schema:Person">
+                  <span property="schema:name">YOHANA DESTA</span>
+                  </span>;
+                  <time property="schema:datePublished" datetime="2015-09" datatype="xsd:gYearMonth">APR 22, 2014</time>.
+               </dd>
+    
+               <dd id="ref-vernacular" typeof="schema:ScholarlyArticle" resource="https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx">
+                  <cite property="schema:name"><a href="https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx">Passwords must meet complexity requirements</a></cite>,
+                  by
+                  <span property="schema:author" typeof="schema:Person">
+      <span property="schema:name">Microsoft</span>
+                  </span>;
+                  <time property="schema:datePublished" datetime="2015-10" datatype="xsd:gYearMonth">10/23/2009</time>.
+               </dd>
+            </dl>
+         </section>
+      </article>
+      <footer>
+      </footer>
+   </body>
+</html>
