@@ -376,15 +376,10 @@
 <p><a href="http://mashable.com/2014/04/22/website-disability-friendly/"><strong>http://mashable.com/2014/04/22/website-disability-friendly/</strong></a></p>
 <p><a href="https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx"><strong>https://technet.microsoft.com/en-us/library/cc786468(v=ws.10).aspx</strong></a></p>
 Contact GitHub 
-<!DOCTYPE html>
-<html lang="ro-RO">
-   <head>
-      <meta charset="utf-8">
-      <meta name="viewport" content="width=device-width">
-      <title>Technical report</title>
-      <link rel="stylesheet" href="scholarly.css">
-      <link rel="stylesheet" href="node_modules/prismjs/themes/prism-coy.css">
-   </head>
+
+
+     
+  
    <body prefix="schema: http://schema.org/ xsd: http://www.w3.org/2001/XMLSchema# sa: https://ns.science.ai/">
       <header>
          <p class="title">Botanical Garden Web Application </p>
@@ -616,5 +611,4 @@ an overview of the use cases:
       </article>
       <footer>
       </footer>
-   </body>
-</html>
+   
